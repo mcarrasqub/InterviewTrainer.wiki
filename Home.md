@@ -10,3 +10,12 @@ Interview Trainer is a project designed to help candidates train and prepare for
 2. [Deliverable 2: Solution design and Functionality preview](./Deliverable-2:-Solution-design-and-Functionality-preview)
 3. [Deliverable 3: MVP](./Deliverable-3:-MVP)
 4. [Deliverable 4: MVP + Documentation](./Deliverable-4:-MVP-and-Documentation)
+
+---
+
+## 📝 Reports
+
+### 1. Weekly meetings
+
+i. [Weekly 1: 2025-07-21](./Weekly-1:-2025-07-21)  
+ii. [Weekly 2: 2025-07-26](./Weekly-2:-2025-07-26)
