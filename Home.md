@@ -26,3 +26,9 @@ i. [Retrospective 1](./Retrospective-1)
 ii. [Retrospective 2](./Retrospective-2)  
 iii. [Retrospective 3](./Retrospective-3)  
 iv. [Retrospective 4](./Retrospective-4)
+
+---
+
+## 🛠️ Activities
+
+1. [Team members](./Team-members)
