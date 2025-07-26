@@ -32,3 +32,5 @@ iv. [Retrospective 4](./Retrospective-4)
 ## 🛠️ Activities
 
 1. [Team members](./Team-members)
+2. [Product vision board](./Product-vision-board)  
+3. [Information Gathering](./Information-Gathering)
