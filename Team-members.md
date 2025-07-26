@@ -1,0 +1,4 @@
+- Mariana Carrasquilla
+- Sofía Gallo
+- David García
+- Valentina Zapata
