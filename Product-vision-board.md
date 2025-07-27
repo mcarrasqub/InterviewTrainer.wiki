@@ -1,1 +1,1 @@
-coming soon
+Vision board
