@@ -33,4 +33,4 @@ iv. [Retrospective 4](./Retrospective-4)
 
 1. [Team members](./Team-members)
 2. [Product vision board](./Product-vision-board)  
-3. [Information Gathering](./Information-Gathering)
+3. [Requirement priorization](./Requirement-priorization)
