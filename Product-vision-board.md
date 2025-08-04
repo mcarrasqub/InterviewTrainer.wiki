@@ -1,1 +1,3 @@
-![Product Vision Board (1)](https://github.com/user-attachments/assets/e0c312ae-b339-4eb0-b279-b8c322e07f1f)
+![Product Vision Board](https://github.com/user-attachments/assets/9b5bdae0-96f2-4262-84c9-47c6ac43380c)
+
+✅Business goals corregido
