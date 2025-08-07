@@ -19,7 +19,7 @@ Interview Trainer is a project designed to help candidates train and prepare for
 
 i. [Weekly 1: 2025-07-24](./Weekly-1:-2025‐07‐24)  
 ii. [Weekly 2: 2025-07-29](./Weekly-2:-2025‐07‐29)
-ii. [Weekly 3: 2025-08-06](./Weekly-2:-2025‐08‐06)
+iii. [Weekly 3: 2025-08-06](./Weekly-2:-2025‐08‐06)
 
 ### 2. Retrospective
 
