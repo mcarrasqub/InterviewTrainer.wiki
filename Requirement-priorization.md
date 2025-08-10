@@ -3,7 +3,7 @@
 |-----|----------------|-------------------------------------|-------------|
 | 1   | M              | Natural language conversation       | THE SYSTEM SHALL ALLOW users to communicate with the AI using natural language (text-based), simulating a realistic soft skills interview experience. |
 | 2   | M              | GPT API integration                 | THE SYSTEM SHALL GENERATE dynamic, context-aware interview questions and follow-up prompts integrating the OpenAI GPT API. |
-| 3   | M              | AI response processing              | THE SYSTEM SHALL PROCESS and display AI-generated responses in real time, maintaining coherent conversation flow. |
+| 3   | M              | AI response processing              | THE SYSTEM SHALL DISPLAY AI-generated responses in real time, maintaining coherent conversation flow. |
 | 4   | M              | Session management with AI          | THE SYSTEM SHALL MAINTAIN the state of each conversation with the AI during the session to ensure continuity (context tracking). |
 | 5   | M              | Input validation and preprocessing  | THE SYSTEM SHALL VALIDATE and preprocess user inputs before sending them to the AI (e.g., trimming whitespace, handling empty inputs). |
 | 6   | M              | Intuitive UI                                                  | THE SYSTEM SHALL DISPLAY an intuitive user interface to ensure ease of navigation and focus on training content. |
