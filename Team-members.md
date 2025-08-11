@@ -2,3 +2,4 @@
 - Sofía Gallo
 - David García
 - Valentina Zapata
+- Felipe Gomez
