@@ -3,7 +3,6 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
-Describe the main purpose of the project.  
 Our software is a tool for people who want to perform better at interviews and through a AI powered simulations get more confident 
 
 ### 1.2 Scope
