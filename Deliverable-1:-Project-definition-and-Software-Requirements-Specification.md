@@ -1,2 +1,147 @@
+# Deliverable 1
 
+## 1. Introduction
+
+### 1.1 Purpose
+Describe the main purpose of the project.  
+Our software is a tool for people who want to perform better at interviews and through a AI powered simulations get more confident 
+
+### 1.2 Scope
+Lumo is a program that provides a way to improve your interview skills over time with the help of AI generated questions and meaningful feedback. It will include interview simulations and standardized performance analytics. 
+
+### 1.3 Product Overview
+
+#### 1.3.1 Product Perspective
+Lumo is a web app that through AI powered interview sessions can give a realistic interview experience and helpful feedback to the user about main skills (empathy, leadership, communication, etc) and customize their experience based on general roles in the workforce. The user will be able to track their process because of the persistence of the data. 
+
+#### 1.3.2 Product Functions
+Lumo’s main function is to be a realistic interview trainer with the advantages of performance analytics and real time feedback 
+
+#### 1.3.3 User Characteristics
+Lumo’s users vary in ages, but our target group are mainly young adults and adults looking for a job with basic knowledge of technology that want a realistic interview experience to get more confident during real life interviews, improve their performance and increase their chance to get an offer. 
+
+#### 1.3.4 Limitations
+Our biggest limitation will be the tokens from the API, limiting the questions in a session to 10-15 questions. Also as a web application it depends on internet connection. 
+
+### 1.4 Definitions
+- **AI**: Artificial Intelligence.   
+- **API**: Application Programming Interface.
+- **Tokens**: The fundamental units of text that AI models use to understand and generate language 
+- **Framework**: The fundamental units of text that AI models use to understand and generate language 
+
+---
+
+## 2. References
+
+- [Next.js](https://nextjs.org/docs/app )  
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/docs/)
+- [Tailwind CSS](https://tailwindcss.com/docs)
+- [shadcn/ui (Headless UI components)](https://ui.shadcn.com/)
+- [Radix UI Primitives (underlying accessible primitives used by shadcn/ui)](https://www.radix-ui.com/primitives/docs/overview/introduction)
+- [Lucide React (icons)](https://lucide.dev/)
+- [Vercel (deployment, previews)](https://vercel.com/docs)
+- [Django documentation](https://docs.djangoproject.com/en/stable)
+
+---
+
+## 3. Specific Requirements
+
+### 3.1 External Interfaces
+- **OpenAI API**
+- **Flask web framework github**
+- **Jinja2 (HTML templating engine via Flask)**
+- **SQLite**
+- **Bootstrap (via templates)**
+- **JavaScript & Fetch API**
+
+### 3.2 Functions
+- **FR-01** – The system shall allow users to communicate with the AI using natural language (text-based), simulating a realistic soft skills interview experience. 
+
+- **FR-02** – The system shall generate dynamic, context-aware interview questions and follow-up prompts by integrating the Gemini API. 
+
+- **FR-03** – The system shall display AI-generated questions in real time, maintaining coherent conversation flow. 
+
+- **FR-04** – The system shall save the state of each conversation with the AI during the session to ensure continuity (context tracking). 
+
+- **FR-05** – The system shall validate user inputs before sending them to the AI (e.g., handling empty inputs). 
+
+- **FR-06** – The system shall allow users to choose a general role in the workforce (e.g., sales, marketing, development, HR). 
+
+- **FR-07** – If the user does not choose a role, then the system shall set the role to “GENERAL.” 
+
+- **FR-08** – The system shall customize the interview questions based on the user's selected role. 
+
+- **FR-09** – The system shall request the AI to identify key soft skills demonstrated in the user’s responses (e.g., empathy, leadership, communication). 
+
+- **FR-10** – The system shall define standardized metrics for each soft skill. 
+
+- **FR-11** – The system shall allow the AI to evaluate user responses based on the standardized metrics. 
+
+- **FR-12** – After the session, the system shall display AI-generated feedback highlighting strengths and areas for improvement 
+
+- **FR-13** – After the session, the system shall display the overall score for the training session. 
+
+- **FR-14** – The system shall provide users with the ability to register in order to store and track personal progress. 
+
+- **FR-15** – The system shall provide users with the ability to log in to store and track personal progress. 
+
+- **FR-16** – The system shall provide users with the ability to log out at any time to securely end their session. 
+
+- **FR-17** – After login, the system shall display a welcome screen or dashboard. 
+
+- **FR-18** – The system shall store each training session result in the user’s session history. 
+
+- **FR-19** – The system shall display the user's profile name and information in the profile tab. 
+
+- **FR-20** – The system shall conduct structured mock interviews consisting of 10 to 15 questions aimed at evaluating the user's soft skills. 
+
+- **FR-21** – The system shall show basic performance analytics (e.g., charts showing improvement over time and per interview for each soft skill). 
+
+### 3.3 Usability Requirements
+- **US-01** – THE SYSTEM SHALL DISPLAY a responsive web interface that adapts to desktop, tablet, and mobile devices. 
+
+- **US-02** – THE SYSTEM SHALL DISPLAY an intuitive user interface to ensure ease of navigation and focus on training content. 
+
+- **US-03** –THE SYSTEM SHALL MAINTAIN a consistent color scheme, typography, and component styling across all pages to reduce cognitive load and improve navigation. 
+
+- **US-04** – THE SYSTEM SHALL PROVIDE immediate and clear visual or textual feedback after each user action  
+
+### 3.4 Performance Requirements
+- **PF01** - After the user clicks “start interview” the system shall display the first question within 3 seconds. 
+
+- **PF-02** - The system shall display AI-generated questions within 3 seconds after the user sends a valid input. 
+
+- **PF-03** - After the user completes an interview session the system shall display the evaluation score and feedback within 6 seconds. 
+
+- **PF-04** - After reconnection or page refresh the system shall restore the user’s interview session context within 2 seconds. 
+
+- **PF05** - While the interview is active the system shall update timers within 1 second delay. 
+
+- **PF06** - The system shall load the login page within 4 seconds. 
+
+### 3.5 Logical Database Requirements
+- **DB01** - Conversations table per training session; link to user and session.  
+
+- **DB02** - Conversation_state stores current_role, question_index, and context JSON.  
+
+- **DB03** - Messages.message_type question, follow_up, answer, feedback, system. 
+
+- **DB04** - Skills table (e.g., empathy, leadership, communication).  
+
+- **DB05** - Evaluations table per session/attempt with evaluator ai, human, per-skill scores JSON, overall_score 0–100.  
+
+- **DB06** - Store latest overall session score; unique per session for “latest” flag. 
+
+- **DB07** - Profiles with display_name, avatar_url, role_preference_id (nullable).  
+
+- **DB08** - Session_history view summarizing sessions, role, score, started/completed timestamps. 
+
+### 3.6 Design Constraints
+Mention any technological or environmental constraints.
+
+---
+
+## 4. Video
+[Link to demo video](URL)
 
