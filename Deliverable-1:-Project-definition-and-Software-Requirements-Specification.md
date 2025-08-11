@@ -168,5 +168,5 @@ Our biggest limitation will be the tokens from the API, limiting the questions i
 ---
 
 ## 4. Video
-[Link to the video](URL)
+[Link to the video](https://eafit-my.sharepoint.com/:v:/g/personal/sgallol2_eafit_edu_co/EUfEoSevT_1BgOiopGBKTPgBZHQVSBrPHHeUlSXyuo0LQA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=186Lko)
 
