@@ -3,7 +3,7 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
-Our software is a tool for people who want to perform better at interviews and through a AI powered simulations get more confident 
+Our software is a tool for people who want to perform better at interviews and through a AI powered simulations get more confident.
 
 ### 1.2 Scope
 Lumo is a program that provides a way to improve your interview skills over time with the help of AI generated questions and meaningful feedback. It will include interview simulations and standardized performance analytics. 
@@ -14,7 +14,7 @@ Lumo is a program that provides a way to improve your interview skills over time
 Lumo is a web app that through AI powered interview sessions can give a realistic interview experience and helpful feedback to the user about main skills (empathy, leadership, communication, etc) and customize their experience based on general roles in the workforce. The user will be able to track their process because of the persistence of the data. 
 
 #### 1.3.2 Product Functions
-Lumo’s main function is to be a realistic interview trainer with the advantages of performance analytics and real time feedback 
+Lumo’s main function is to be a realistic interview trainer with the advantages of performance analytics and real time feedback.
 
 #### 1.3.3 User Characteristics
 Lumo’s users vary in ages, but our target group are mainly young adults and adults looking for a job with basic knowledge of technology that want a realistic interview experience to get more confident during real life interviews, improve their performance and increase their chance to get an offer. 
@@ -48,8 +48,7 @@ Our biggest limitation will be the tokens from the API, limiting the questions i
 
 ### 3.1 External Interfaces
 - **OpenAI API**
-- **Flask web framework github**
-- **Jinja2 (HTML templating engine via Flask)**
+- **Django**
 - **SQLite**
 - **Bootstrap (via templates)**
 - **JavaScript & Fetch API**
