@@ -121,27 +121,54 @@ Our biggest limitation will be the tokens from the API, limiting the questions i
 - **PF06** - The system shall load the login page within 4 seconds. 
 
 ### 3.5 Logical Database Requirements
-- **DB01** - Conversations table per training session; link to user and session.  
+- **DB-01** - THE SYSTEM SHALL STORE each conversation in a Conversations table, linking it to the corresponding user and training session. 
 
-- **DB02** - Conversation_state stores current_role, question_index, and context JSON.  
+- **DB-02** - THE SYSTEM SHALL STORE the current role, question index, and conversation context in JSON format within a Conversation_state table for session continuity. 
 
-- **DB03** - Messages.message_type question, follow_up, answer, feedback, system. 
+- **DB-03** - THE SYSTEM SHALL STORE each message in the Messages table with a message_type field supporting: question, answer, feedback, and system
 
-- **DB04** - Skills table (e.g., empathy, leadership, communication).  
+- **DB-04** - THE SYSTEM SHALL STORE soft skills (e.g., empathy, leadership, communication) in a Skills table to allow per-skill evaluation.  
 
-- **DB05** - Evaluations table per session/attempt with evaluator ai, human, per-skill scores JSON, overall_score 0–100.  
+- **DB-05** - THE SYSTEM SHALL STORE evaluation results in an Evaluations table per session or attempt, including evaluator type (AI or human), per-skill scores in JSON, and an overall score ranging from 0 to 100.  
 
-- **DB06** - Store latest overall session score; unique per session for “latest” flag. 
+- **DB-06** - THE SYSTEM SHALL STORE the latest overall session score with a unique “latest” flag per session.
 
-- **DB07** - Profiles with display_name, avatar_url, role_preference_id (nullable).  
+- **DB-07** - THE SYSTEM SHALL STORE user profile data including display_name, avatar_url, and an optional role_preference_id in the Profiles table.
 
-- **DB08** - Session_history view summarizing sessions, role, score, started/completed timestamps. 
+- **DB-08** - THE SYSTEM SHALL PROVIDE a Session_history view summarizing sessions with fields for role, score, and timestamps for start and completion. 
 
 ### 3.6 Design Constraints
-Mention any technological or environmental constraints.
+
+#### 3.6.1 Technological Constraints 
+
+- **API Usage Limits** – The systems’s AI-driven interview sessions are limited by the token allowance of the AI API, restricting each mock interview to 10-15 questions. 
+
+- **Platform Scope** - The application will be delivered as a web app only; no native mobile or desktop versions are planned in this phase. 
+
+- **Internet Dependence** – The app requires a stable internet connection to access IA services and store session data. 
+
+- **Backend Framework** – Backend must be implemented in Django (Python) with a SQLite database for persistent storage in this initial release. 
+
+#### 3.6.2 Environmental Constraints 
+
+- **Browser Compatibility** – Must support the latest stable version of Chrome, Firefox, and Safari. 
+
+#### 3.6.3 Resource Constraints 
+
+- **Team Skillset** - Development is limited to the team’s existing profiency JavaScript, Django, and AI API integrations. 
+
+- **Budget Limitations** – Any additional third-party tools or API credits must be approved within the allocated project Budget. 
+
+- **Human Resource Constraints** – This project will be developed by a small team of students with limited availability due to academic schedules. This restricts total weekly working hours and may slow feature development. 
+
+#### 3.64 Regulatory & Compliance Constraints 
+
+- **Privacy & Data Protection** – Must comply with applicable privacy regulations when handling personal data. 
+
+- **Data Retention** - User Data and analytics must be restored to securely and accessible only to authenticated users. 
 
 ---
 
 ## 4. Video
-[Link to demo video](URL)
+[Link to the video](URL)
 
