@@ -47,7 +47,7 @@ Our biggest limitation will be the tokens from the API, limiting the questions i
 ## 3. Specific Requirements
 
 ### 3.1 External Interfaces
-- **OpenAI API**
+- **Gemini API**
 - **Django**
 - **SQLite**
 - **Bootstrap (via templates)**
