@@ -6,7 +6,7 @@
 
 ## 1.2. Component Diagram
 
-![componentdiagram](https://github.com/user-attachments/assets/a26d5791-c7bd-425b-8a97-5a9e782444ea)
+![modelo_Componentes](https://github.com/user-attachments/assets/b400317b-fb0e-4056-a987-6366e06feb5d)
 
 ### Description:
 The component diagram represents the main architecture of the InterviewTrainer project, a web platform for practicing job interviews with artificial intelligence and receiving automatic competency evaluations.
