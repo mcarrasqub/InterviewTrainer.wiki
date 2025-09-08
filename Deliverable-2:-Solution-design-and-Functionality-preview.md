@@ -64,12 +64,10 @@ interview_trainer depends on accounts for user authentication and profile manage
 
 
 ## Repository
-Links
-Repo: 
-Wiki: 
-PRs: 
-Issues: 
-Actions:
+### Links
+## Repo: https://github.com/mcarrasqub/InterviewTrainer.git
+## Wiki: https://github.com/mcarrasqub/InterviewTrainer/wiki
+## Issues: https://github.com/mcarrasqub/InterviewTrainer/issues
 
 ## Video 
 
