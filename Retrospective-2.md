@@ -31,19 +31,14 @@
 <p data-start="952" data-end="1015"><strong data-start="952" data-end="962">Issue:</strong> Daily stand-ups often run too long and lose focus.</p>
 <hr data-start="1017" data-end="1020">
 <h2 data-start="1022" data-end="1041">🚀 Action Plan</h2>
-\begin{table}[h!]
-\centering
-\begin{tabular}{|l|l|l|}
-\hline
-\textbf{Area} & \textbf{Action} & \textbf{Owner} \\ \hline
-PR Reviews & Define 24h maximum rule for reviewing PRs & Entire Team \\ \hline
-Branching Strategy & Align on clear flow (\texttt{main}, \texttt{develop}, \texttt{feature/*}) & Tech Lead \\ \hline
-Documentation & Add README/Wiki update checklist to each sprint & Developers \\ \hline
-Team Alignment & Introduce 15-min midweek sync (Wednesdays) & Scrum Master \\ \hline
-Meeting Efficiency & Timebox dailies to 15 min, with parking lot for extra topics & Scrum Master \\ \hline
-\end{tabular}
-\caption{Sprint Retrospective Action Plan}
-\end{table}
+## 🚀 Action Plan  
+
+| **Area**               | **Action**                                | **Owner**          |  
+|------------------------|-------------------------------------------|--------------------|  
+| PR Reviews          | Define 24h maximum rule for reviewing PRs        | Entire Team        |  
+| Prioritization         | Pre-sprint backlog refinement with Scrum master    | Scrum Master       |  
+| Task Management        | Split 1+ large task per sprint            | Developers         |  
+| Git                    | Git cheat-sheet            | Tech Lead          |  
 
 <!--EndFragment-->
 </body>
