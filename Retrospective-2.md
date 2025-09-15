@@ -31,16 +31,20 @@
 <p data-start="952" data-end="1015"><strong data-start="952" data-end="962">Issue:</strong> Daily stand-ups often run too long and lose focus.</p>
 <hr data-start="1017" data-end="1020">
 <h2 data-start="1022" data-end="1041">🚀 Action Plan</h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group w-fit _tableWrapper_1rjym_13 flex flex-col-reverse">
-Area | Action | Owner
--- | -- | --
-PR Reviews | Define 24h maximum rule for reviewing PRs | Entire Team
-Branching Strategy | Align on clear flow (main, develop, feature/*) | Tech Lead
-Documentation | Add README/Wiki update checklist to each sprint | Developers
-Team Alignment | Introduce 15-min midweek sync (Wednesdays) | Scrum Master
-Meeting Efficiency | Timebox dailies to 15 min, with parking lot for extra topics | Scrum Master
+\begin{table}[h!]
+\centering
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Area} & \textbf{Action} & \textbf{Owner} \\ \hline
+PR Reviews & Define 24h maximum rule for reviewing PRs & Entire Team \\ \hline
+Branching Strategy & Align on clear flow (\texttt{main}, \texttt{develop}, \texttt{feature/*}) & Tech Lead \\ \hline
+Documentation & Add README/Wiki update checklist to each sprint & Developers \\ \hline
+Team Alignment & Introduce 15-min midweek sync (Wednesdays) & Scrum Master \\ \hline
+Meeting Efficiency & Timebox dailies to 15 min, with parking lot for extra topics & Scrum Master \\ \hline
+\end{tabular}
+\caption{Sprint Retrospective Action Plan}
+\end{table}
 
-</div></div>
 <!--EndFragment-->
 </body>
 </html>
