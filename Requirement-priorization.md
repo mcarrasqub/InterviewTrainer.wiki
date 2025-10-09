@@ -1,26 +1,26 @@
 
 | ID  | Prioritization | Requirement                         | Description |
 |-----|----------------|-------------------------------------|-------------|
-| 1   | M              | Natural language conversation       | THE SYSTEM SHALL ALLOW users to communicate with the AI using natural language (text-based), simulating a realistic soft skills interview experience. |
-| 2   | M              | GPT API integration                 | THE SYSTEM SHALL GENERATE dynamic, context-aware interview questions and follow-up prompts integrating the OpenAI GPT API. |
-| 3   | M              | AI response processing              | THE SYSTEM SHALL DISPLAY AI-generated questions in real time, maintaining coherent conversation flow. |
-| 4   | M              | Session management with AI          | THE SYSTEM SHALL SAVE the state of each conversation with the AI during the session to ensure continuity (context tracking). |
-| 5   | M              | Input validation and preprocessing  | THE SYSTEM SHALL VALIDATE user inputs before sending them to the AI (e.g., handling empty inputs). |
-| 6   | M              | Election of a role                 | THE SYSTEM SHALL ALLOW the users to choose a general role in workforce to (e.g., sales, marketing, development, HR). |
+| 1   | M✅              | Natural language conversation       | THE SYSTEM SHALL ALLOW users to communicate with the AI using natural language (text-based), simulating a realistic soft skills interview experience. |
+| 2   | M✅              | GPT API integration                 | THE SYSTEM SHALL GENERATE dynamic, context-aware interview questions and follow-up prompts integrating the OpenAI GPT API. |
+| 3   | M✅              | AI response processing              | THE SYSTEM SHALL DISPLAY AI-generated questions in real time, maintaining coherent conversation flow. |
+| 4   | M✅              | Session management with AI          | THE SYSTEM SHALL SAVE the state of each conversation with the AI during the session to ensure continuity (context tracking). |
+| 5   | M✅              | Input validation and preprocessing  | THE SYSTEM SHALL VALIDATE user inputs before sending them to the AI (e.g., handling empty inputs). |
+| 6   | M✅              | Election of a role                 | THE SYSTEM SHALL ALLOW the users to choose a general role in workforce to (e.g., sales, marketing, development, HR). |
 | 7   | M              | Default role                | IF THE USER doesnt choose a role THEN THE SYSTEM SHALL set it as "GENERAL" |
-| 8   | M              | Costumizable interview                 | THE SYSTEM SHALL COSTUMIZE the interview questions based on the user's role. |
-| 9   | M              | Performance tagging                 | THE SYSTEM SHALL ASK the AI to identify key soft skills demonstrated in the user’s responses (e.g., empathy, leadership, communication). |
-| 10   | M              | Stablishing metrics  | THE SYSTEM SHALL STABLISH standarized metrics for each soft skill |
-| 11   | M              | Calculation of scores  | THE SYSTEM SHALL ALLOW the AI to EVALUATE the responses based on the standarized metrics |
-| 12   | M              | Feedback generation                 | AFTER the session, THE SYSTEM SHALL DISPLAY AI-generated feedback highlighting strengths and areas for improvement. |
-| 13   | M              | Session score                                               | AFTER the session, THE SYSTEM SHALL DISPLAY EACH training session score. |
-| 14   | M              | Register                                           | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO REGISTER in order to store and track personal progress. |
-| 15   | M              | Log in                                           | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG IN in order to store and track personal progress. |
-| 16  | M              | Log out functionality                                         | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG OUT at any time to securely end their session. |
-| 17  | M              | Welcome screen/dashboard                                      | AFTER login, THE SYSTEM SHALL DISPLAY a welcome screen or dashboard. |
-| 18   | M              | Session history                                               | THE SYSTEM SHALL STORE EACH training session result in the user’s session history. |
+| 8   | M✅              | Costumizable interview                 | THE SYSTEM SHALL COSTUMIZE the interview questions based on the user's role. |
+| 9   | M✅              | Performance tagging                 | THE SYSTEM SHALL ASK the AI to identify key soft skills demonstrated in the user’s responses (e.g., empathy, leadership, communication). |
+| 10   | M✅              | Stablishing metrics  | THE SYSTEM SHALL STABLISH standarized metrics for each soft skill |
+| 11   | M✅              | Calculation of scores  | THE SYSTEM SHALL ALLOW the AI to EVALUATE the responses based on the standarized metrics |
+| 12   | M✅              | Feedback generation                 | AFTER the session, THE SYSTEM SHALL DISPLAY AI-generated feedback highlighting strengths and areas for improvement. |
+| 13   | M✅              | Session score                                               | AFTER the session, THE SYSTEM SHALL DISPLAY EACH training session score. |
+| 14   | M✅              | Register                                           | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO REGISTER in order to store and track personal progress. |
+| 15   | M✅              | Log in                                           | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG IN in order to store and track personal progress. |
+| 16  | M✅              | Log out functionality                                         | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG OUT at any time to securely end their session. |
+| 17  | M✅              | Welcome screen/dashboard                                      | AFTER login, THE SYSTEM SHALL DISPLAY a welcome screen or dashboard. |
+| 18   | M✅              | Session history                                               | THE SYSTEM SHALL STORE EACH training session result in the user’s session history. |
 | 19   | M              | Profile                                               | THE SYSTEM SHALL DISPLAY the user's profile name and information in the profile tap. |
-| 20  | M              | Structured mock interviews                      | THE SYSTEM SHALL CONDUCT structured mock interviews consisting of 10 to 15 questions aimed at evaluating the user's soft skills. |
+| 20  | M✅              | Structured mock interviews                      | THE SYSTEM SHALL CONDUCT structured mock interviews consisting of 5 to 10 questions aimed at evaluating the user's soft skills. |
 | 21  | M              | Soft skills performance analytics               | THE SYSTEM SHALL SHOW basic performance analytics (e.g., charts showing improvement over time and for each interview per soft skill). |
 | 22  | S              | Countdown timer                                               | THE SYSTEM SHOULD DISPLAY a countdown timer to simulate real interview pressure and fluency. |
 | 23  | S              | Interrupt interview      | THE SYSTEM SHOULD PROVIDE the user WITH THE ABILITY TO end the interview session at any moment. |
