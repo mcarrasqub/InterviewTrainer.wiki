@@ -22,11 +22,11 @@
 | 19   | M              | Profile                                               | THE SYSTEM SHALL DISPLAY the user's profile name and information in the profile tap. |
 | 20  | M✅              | Structured mock interviews                      | THE SYSTEM SHALL CONDUCT structured mock interviews consisting of 5 to 10 questions aimed at evaluating the user's soft skills. |
 | 21  | M              | Soft skills performance analytics               | THE SYSTEM SHALL SHOW basic performance analytics (e.g., charts showing improvement over time and for each interview per soft skill). |
-| 22  | S              | Countdown timer                                               | THE SYSTEM SHOULD DISPLAY a countdown timer to simulate real interview pressure and fluency. |
-| 23  | S              | Interrupt interview      | THE SYSTEM SHOULD PROVIDE the user WITH THE ABILITY TO end the interview session at any moment. |
-| 24  | S              | Interruption conditions      | IF THE USER INTERRUPTS the session THEN THE SYSTEM SHOULD DISPLAY a message saying that the system is unable to asses a score or feedback |
-| 25  | S              | Interruption confirmation      | BEFORE interrupting an interview session, THE SYSTEM SHOULD DISPLAY a confirmation prompt to prevent accidental cancellation. |
-| 26  | S              | Interview tips or quotes                                      | THE SYSTEM SHOULD DISPLAY short interview tips or motivational quotes after the completion of interview simulation. |
+| 22  | S👌              | Countdown timer                                               | THE SYSTEM SHOULD DISPLAY a countdown timer to simulate real interview pressure and fluency. |
+| 23  | S✅              | Interrupt interview      | THE SYSTEM SHOULD PROVIDE the user WITH THE ABILITY TO end the interview session at any moment. |
+| 24  | S✅              | Interruption conditions      | IF THE USER INTERRUPTS the session THEN THE SYSTEM SHOULD DISPLAY a message saying that the system is unable to asses a score or feedback |
+| 25  | S✅              | Interruption confirmation      | BEFORE interrupting an interview session, THE SYSTEM SHOULD DISPLAY a confirmation prompt to prevent accidental cancellation. |
+| 26  | S👌              | Interview tips or quotes                                      | THE SYSTEM SHOULD DISPLAY short interview tips or motivational quotes after the completion of interview simulation. |
 | 27  | S              | Gamification elements                                         | THE SYSTEM SHOULD DISPLAY gamified elements such as streaks or badges to encourage continued engagement and motivation. |
 | 28  | S              | Submission confirmation                                 | THE SYSTEM SHOULD DISPLAY a confirmation button for user before ending an interview session to prevent accidental submission. |
 | 29   | S              | Stablishing scoring benchmarks  | THE SYSTEM SHOULD STABLISH standarized scoring benchmarks for each level( "Beginner", "Ready", or "Expert") |
