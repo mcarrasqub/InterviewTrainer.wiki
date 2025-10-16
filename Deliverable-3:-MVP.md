@@ -4,7 +4,7 @@
 
 
 ![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
-# Nuevos componentes o detalles añadidos:
+## Nuevos componentes o detalles añadidos:
 
 Más librerías listadas dentro de la sección Installed from the project → Libraries:
 
@@ -22,7 +22,7 @@ Más librerías listadas dentro de la sección Installed from the project → Li
 
 •	python-decouple
 
-# Nueva base de datos con tablas adicionales:
+## Nueva base de datos con tablas adicionales:
 
 Se agregan UserAnalytics y una segunda caja de FeedbackReport.
 
