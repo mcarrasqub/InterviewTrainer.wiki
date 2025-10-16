@@ -31,6 +31,40 @@ Se agregan UserAnalytics y una segunda caja de FeedbackReport.
 ## 1.2. Component Diagram
 ![Imagen de WhatsApp 2025-10-16 a las 18 51 14_3095a2d2](https://github.com/user-attachments/assets/c2dd1bdb-87f8-46c2-bb66-1f0dcba44bd4)
 
+## Nuevos elementos agregados en el nuevo diagrama (primera imagen)
+### 1. Separación por componentes lógicos más clara
+
+Se introduce un nuevo componente central llamado Lumo Project Core, que antes no existía.
+Este componente actúa como núcleo del sistema dentro del Servidor Django, encargado de la configuración y de la comunicación entre las apps y los artefactos.
+
+### 2. Nuevos artefactos representados
+
+Se agregan explícitamente dos artefactos:
+
+•	.env → Archivo de configuración de entorno.
+
+•	db.sqlite3 → Base de datos local.
+
+
+### 3. Nuevas interfaces definidas
+
+•	IHttpRequest: Define la interacción entre el cliente web y el servidor.
+
+•	IWeb_Response: Especifica el canal de respuesta del servidor hacia el cliente.
+
+•	IGeminiService: Representa la conexión hacia el servicio externo de Gemini API.
+
+•	IConfigFile y IDatabaseAccess: Representan los puntos de interacción internos del servidor con el archivo .env y la base de datos db.sqlite3.
+
+
+###4. Nuevo componente externo
+
+Se añadió explícitamente el Servicio externo (GEMINI API) como componente separado, con su respectiva interfaz de comunicación (IGeminiService).
+
+
+###5. Reorganización de las aplicaciones internas
+
+Las apps Evaluation e Interview Trainer se mantienen, pero ahora están contenidas dentro del “Servidor Django”.
 
 
 
