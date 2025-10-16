@@ -29,11 +29,11 @@ Se agregan UserAnalytics y una segunda caja de FeedbackReport.
 
 
 ## 1.2. Component Diagram
+![Imagen de WhatsApp 2025-10-16 a las 18 51 14_3095a2d2](https://github.com/user-attachments/assets/c2dd1bdb-87f8-46c2-bb66-1f0dcba44bd4)
 
-![modelo_Componentes](https://github.com/user-attachments/assets/b400317b-fb0e-4056-a987-6366e06feb5d)
 
-### Description:
-The component diagram represents the main architecture of the InterviewTrainer project, a web platform for practicing job interviews with artificial intelligence and receiving automatic competency evaluations.
+
+
 
 #### **Main Components**
 This component manages all logic related to interview simulation and conversational interaction with AI.
