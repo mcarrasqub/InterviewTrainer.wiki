@@ -2,7 +2,9 @@
 
 ## 1.1. Deployment Diagram
 
-![deploymentmodel (1)](https://github.com/user-attachments/assets/c3d3c019-acfb-4f93-bcbd-37e537f63eae)
+
+![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
+
 
 ## 1.2. Component Diagram
 
