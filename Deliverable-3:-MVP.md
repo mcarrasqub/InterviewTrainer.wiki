@@ -57,45 +57,14 @@ Se agregan explícitamente dos artefactos:
 •	IConfigFile y IDatabaseAccess: Representan los puntos de interacción internos del servidor con el archivo .env y la base de datos db.sqlite3.
 
 
-###4. Nuevo componente externo
+### 4. Nuevo componente externo
 
 Se añadió explícitamente el Servicio externo (GEMINI API) como componente separado, con su respectiva interfaz de comunicación (IGeminiService).
 
 
-###5. Reorganización de las aplicaciones internas
+### 5. Reorganización de las aplicaciones internas
 
 Las apps Evaluation e Interview Trainer se mantienen, pero ahora están contenidas dentro del “Servidor Django”.
-
-
-
-
-#### **Main Components**
-This component manages all logic related to interview simulation and conversational interaction with AI.
-It includes functions for:
-- User registration and interview type selection (register, select_interview_type).
-- Starting and managing chat sessions (chat, chat_session, session_detail).
-- Sending and receiving messages (send_message).
-- Generating AI responses (generate_response).
-- User profile configuration (profile_settings).
-- Querying sessions (get_sessions).
-
-#### **Evaluation**
-This component is responsible for the automatic evaluation of interviews and competency analysis.
-It includes functions for:
-
-- Generating and displaying detailed feedback per session (session_feedback, get_session_evaluation).
-- Analyzing user progress and performance (competency_analysis, get_user_analytics).
-- Generating reports and summaries (generate_report).
-- Querying evaluation history and user dashboard.
-
-#### **accounts (Django)**
-This component uses Django’s standard authentication system for user management:
-
-- User registration.
-- Login and logout.
-
-#### **relationships**
-interview_trainer depends on accounts for user authentication and profile management and interview_trainer interacts with evaluation to request feedback generation and competency analysis at the end of an interview.
 
 ## Data Model
 
