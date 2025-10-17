@@ -171,6 +171,7 @@ _Gana confianza. Gana oportunidades._
 •	#4F46E5
 •	#7C3AED
 •	#764ba2
+
 <img width="428" height="429" alt="image" src="https://github.com/user-attachments/assets/ffa00d10-a984-40a4-8230-8aee21a4729d" />
 
 
