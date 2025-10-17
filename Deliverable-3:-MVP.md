@@ -163,6 +163,18 @@ En el pasado, las relaciones eran más conceptuales, sin claves ni direccionalid
 ## Logo 
 <img width="862" height="326" alt="ChatGPT Image Oct 16, 2025, 05_33_20 PM" src="https://github.com/user-attachments/assets/7a9fcfe0-08f3-4096-b564-bc0fac97991f" />
 
+## Slogan
+_Gana confianza. Gana oportunidades._
+
+## Paleta de colores
+•	#667eea
+•	#4F46E5
+•	#7C3AED
+•	#764ba2
+<img width="428" height="429" alt="image" src="https://github.com/user-attachments/assets/ffa00d10-a984-40a4-8230-8aee21a4729d" />
+
+
+
 
 
 # MockUps
