@@ -91,7 +91,7 @@ Contiene campos analíticos como:
 Esta tabla conecta con UserProfile y permite almacenar métricas globales de desempeño por usuario.
 (No aparece en el diagrama pasado).
 
-### 2. Campos nuevos o modificados
+## 2. Campos nuevos o modificados
 ### En UserProfile
 
 Se mantiene igual, pero el nuevo diagrama  añade los tipos de datos (INT, VARCHAR, DATETIME).
@@ -147,7 +147,7 @@ El diagrama nuevo es más completo:
 
 Añade los campos performance_level, session_duration_minutes, generated_at y is_final. Además, define los tipos de datos (TEXT, FLOAT, DATETIME, BOOLEAN).
 
-### 3. Relaciones nuevas o modificadas
+## 3. Relaciones nuevas o modificadas
 
 UserAnalytics ↔ UserProfile → Nueva relación de 1 a 1 (no existía).
 
