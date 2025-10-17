@@ -31,7 +31,7 @@ Se agregan UserAnalytics y una segunda caja de FeedbackReport.
 ## 1.2. Component Diagram
 ![Imagen de WhatsApp 2025-10-16 a las 18 51 14_3095a2d2](https://github.com/user-attachments/assets/c2dd1bdb-87f8-46c2-bb66-1f0dcba44bd4)
 
-## Nuevos elementos agregados en el nuevo diagrama (primera imagen)
+## Nuevos elementos agregados en el nuevo diagrama 
 ### 1. Separación por componentes lógicos más clara
 
 Se introduce un nuevo componente central llamado Lumo Project Core, que antes no existía.
