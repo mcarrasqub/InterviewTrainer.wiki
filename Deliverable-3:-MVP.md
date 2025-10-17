@@ -98,7 +98,7 @@ Se mantiene igual, pero el nuevo diagrama  añade los tipos de datos (INT, VARCH
 
 También detalla la clave primaria (PK) y la fecha de creación created_at.
 
-## En ChatMessage
+### En ChatMessage
 
 Se mantiene la misma estructura, pero:
 
