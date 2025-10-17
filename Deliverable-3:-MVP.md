@@ -198,4 +198,4 @@ _Gana confianza. Gana oportunidades._
 
 ## Video 
 
-URL youtube: [https://youtu.be/-KKXCmAZNkQ?si=TBrlJycZxSgZSKu5] 
+URL youtube: https://youtu.be/-KKXCmAZNkQ?si=TBrlJycZxSgZSKu5 
