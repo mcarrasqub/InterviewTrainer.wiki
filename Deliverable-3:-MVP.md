@@ -158,6 +158,11 @@ En el diagrama nuevo, todas las relaciones tienen multiplicidad y sentido lógic
 
 En el pasado, las relaciones eran más conceptuales, sin claves ni direccionalidad explícita.
 
+# 2 Corporate Image
+
+## Logo 
+<img width="1024" height="1024" alt="ChatGPT Image Oct 16, 2025, 05_33_20 PM" src="https://github.com/user-attachments/assets/917bbd7c-2b12-4784-b71a-36caa54a0eeb" />
+
 
 # MockUps
 ## 1
