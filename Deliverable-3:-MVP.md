@@ -178,24 +178,16 @@ _Gana confianza. Gana oportunidades._
 
 
 
-# MockUps
-## 1
-![1](https://github.com/user-attachments/assets/c4ad59ba-8fb2-462b-89c1-381c1ee89cc0)
+## Main interfaces
+<img width="724" height="415" alt="image" src="https://github.com/user-attachments/assets/757b6482-5574-484a-addb-c01141b440fa" />
+<img width="723" height="416" alt="image" src="https://github.com/user-attachments/assets/e5fc1dfa-31ed-4f0b-8ccd-7661c04cb23a" />
+<img width="567" height="695" alt="image" src="https://github.com/user-attachments/assets/0538469b-d235-4ded-a602-6087781bb302" />
+<img width="675" height="388" alt="image" src="https://github.com/user-attachments/assets/22609694-4b65-486e-9a54-04bd7b28836f" />
+<img width="687" height="395" alt="image" src="https://github.com/user-attachments/assets/2abfb7bd-19ef-426e-b577-282a5ce7e5bc" />
 
-## 2
-![2](https://github.com/user-attachments/assets/bbeb39c1-1e4f-4826-9acd-893b3cf14f69)
 
-## 3
-![3](https://github.com/user-attachments/assets/d548b463-fdf2-464b-9ab1-442c6d07fb35)
 
-## 4
-![4](https://github.com/user-attachments/assets/04a34e6f-aaab-4705-9e31-a4bedf16173a)
 
-## 5
-![5](https://github.com/user-attachments/assets/d2abd180-5205-4bee-a8ea-91c07652eb78)
-
-## 6
-![6](https://github.com/user-attachments/assets/c6c61367-cdac-4e1a-a051-04e5054e8f4d)
 
 
 ## Repository
