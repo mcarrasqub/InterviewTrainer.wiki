@@ -66,7 +66,7 @@ Se añadió explícitamente el Servicio externo (GEMINI API) como componente sep
 
 Las apps Evaluation e Interview Trainer se mantienen, pero ahora están contenidas dentro del “Servidor Django”.
 
-## Data Model
+## 1.3 Data Model
 ![UML class - DiagramaER](https://github.com/user-attachments/assets/1bb8e7db-96e3-49e1-9464-2589ddf7f46c)
 ## 1. Nuevas tablas o entidades
 
