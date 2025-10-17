@@ -67,8 +67,97 @@ Se añadió explícitamente el Servicio externo (GEMINI API) como componente sep
 Las apps Evaluation e Interview Trainer se mantienen, pero ahora están contenidas dentro del “Servidor Django”.
 
 ## Data Model
+![UML class - DiagramaER](https://github.com/user-attachments/assets/1bb8e7db-96e3-49e1-9464-2589ddf7f46c)
+## 1. Nuevas tablas o entidades
 
-![datamodel](https://github.com/user-attachments/assets/dc54c242-5898-4321-a9a5-5bdf458cc3e7)
+### UserAnalytics 
+Nueva entidad completa que no existía antes.
+Contiene campos analíticos como:
+
+•	total_sessions_evaluated
+
+•	average_overall_score
+
+•	strongest_competency
+
+•	weakest_competency
+
+•	total_questions_answered
+
+•	total_session_times_minutes
+
+•	last_updated
+
+Esta tabla conecta con UserProfile y permite almacenar métricas globales de desempeño por usuario.
+(No aparece en el diagrama pasado).
+
+### 2. Campos nuevos o modificados
+### En UserProfile
+
+Se mantiene igual, pero el nuevo diagrama  añade los tipos de datos (INT, VARCHAR, DATETIME).
+
+También detalla la clave primaria (PK) y la fecha de creación created_at.
+
+## En ChatMessage
+
+Se mantiene la misma estructura, pero:
+
+En el diagrama nuevo los tipos de datos están especificados (BOOLEAN, TEXT, DATETIME).
+
+En el diagrama pasado no se indican tipos ni restricciones.
+
+En InterviewSession
+
+### Se agregan atributos nuevos:
+
+•	updated_at
+
+•	is_active
+
+•	is_completed
+
+•	questions_asked
+
+Además, el nuevo diagrama define claramente la clave foránea (FK) user_id y su tipo.
+
+El pasado no tenía updated_at ni los indicadores booleanos.
+
+### En CompetencyDefinition
+
+En el diagrama pasado aparece el índice UK(order, name) (clave única compuesta).
+En el nuevo no se muestra esta restricción.
+
+En el nuevo se añaden tipos de datos (TEXT, VARCHAR(50)...) y un campo nuevo:
+
+•	evaluation_criteria
+
+### En CompetencyScore
+
+En el diagrama nuevo se redefine:
+
+(FK) report_id y (FK) competency_id 
+
+### Campos nuevos: 
+competency_name y feedback.
+
+
+### En FeedbackReport
+
+El diagrama nuevo es más completo:
+
+Añade los campos performance_level, session_duration_minutes, generated_at y is_final. Además, define los tipos de datos (TEXT, FLOAT, DATETIME, BOOLEAN).
+
+### 3. Relaciones nuevas o modificadas
+
+UserAnalytics ↔ UserProfile → Nueva relación de 1 a 1 (no existía).
+
+CompetencyScore ↔ FeedbackReport → Reemplaza la antigua relación con InterviewSession.
+Ahora las puntuaciones se asocian a los reportes, no directamente a las sesiones.
+
+En el diagrama nuevo, todas las relaciones tienen multiplicidad y sentido lógico (PK/FK).
+
+En el pasado, las relaciones eran más conceptuales, sin claves ni direccionalidad explícita.
+
 
 # MockUps
 ## 1
