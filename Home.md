@@ -28,7 +28,8 @@ viii. [Weekly 8: 2025-09-12](./Weekly-8:-2025‐09‐12)
 ix. [Weekly 9: 2025-09-20](./Weekly-9:-2025-09-20)   
 x. [weekly 10: 2025-09-27](./Weekly-10:-2025-09-27)  
 xi. [weekly 11: 2025-10-04](./Weekly-11:-2025-10-04)   
-xii. [weekly 12: 2025-10-11](./Weekly-12:-2025-10-11)
+xii. [weekly 12: 2025-10-11](./Weekly-12:-2025-10-11)  
+xiii. [weekly 13: 2025-10-18](./Weekly-13:-2025-10-18)
 
 ### 2. Retrospective
 
