@@ -23,11 +23,11 @@
 
 <Brief description of the runtime topology and environments.>
 
-- **Client**: <Flutter mobile app / React web>
-- **API**: <Django REST / Express>
-- **DB**: <PostgreSQL / MySQL / MongoDB> (version)
+- **Client**: <Androi - iOS / Browser over HTTP>
+- **API**: <Django REST>
+- **DB**: <SQLite3)
 - **Auth**: <JWT / OAuth2>
-- **Infra**: <Docker / Kubernetes / Render / AWS / Vercel> (regions, versions if relevant)
+- **Infra**: <AWS> (regions, versions if relevant)
 
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
