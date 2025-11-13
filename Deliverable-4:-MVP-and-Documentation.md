@@ -56,9 +56,6 @@
 - evaluation → database  
 - ai-assistant → external LLM API  
 - ai-assistant → config  
-- notifications → users  
-- notifications → evaluation  
-- notifications → interview-trainer  
 - config → all modules  
 - database → all modules using ORM  
 
