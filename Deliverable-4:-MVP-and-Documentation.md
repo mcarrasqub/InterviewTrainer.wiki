@@ -32,7 +32,6 @@
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
 
-> **Note**: Respect UML notation (nodes, artifacts, execution environments, communication paths, stereotypes).
 
 ## 2.2 Implementation view (Component diagram)
 
