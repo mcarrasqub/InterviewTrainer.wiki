@@ -12,7 +12,7 @@
 | FR-05 | THE SYSTEM SHALL VALIDATE AND NORMALIZE all the user inputs ENSURING they are not empty AND contain no unnecessary spaces. | [x] | S1 |
 | FR-14 | HE SYSTEM SHALL IMPLEMENT a secure registration and login mechanism STORING credentials in an encrypted way. | [x] | S1 |
 | FR-16 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG OUT at any time FINALIZING the active session correctly. | [x] | S1 |
-| FR-05 | <…> | [ ] | — |
+| FR-05 | AFTER a successful login THE SYSTEM SHALL DISPLAY a welcome/dashboard screen WITH OPTIONS TO start an interview. | [x] | S1 |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
