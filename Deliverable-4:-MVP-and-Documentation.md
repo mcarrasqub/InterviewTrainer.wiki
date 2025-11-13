@@ -24,7 +24,7 @@
 <Brief description of the runtime topology and environments.>
 
 - **Client**: <Androi - iOS / Browser over HTTP>
-- **API**: <Django REST>
+- **API**: <Python 3.x>
 - **DB**: <SQLite3)
 - **Auth**: <JWT / OAuth2>
 - **Infra**: <AWS> (regions, versions if relevant)
