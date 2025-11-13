@@ -13,8 +13,8 @@
 | FR-14 | HE SYSTEM SHALL IMPLEMENT a secure registration and login mechanism STORING credentials in an encrypted way. | [x] | S1 |
 | FR-16 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG OUT at any time FINALIZING the active session correctly. | [x] | S1 |
 | FR-17 | AFTER a successful login THE SYSTEM SHALL DISPLAY a welcome/dashboard screen WITH OPTIONS TO start an interview. | [x] | S1 |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
+| FR-08 | THE SYSTEM SHALL COSTUMIZE the interview questions based on the user's role. | [x] | S2 |
+| FR-06 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO SELECT a job role FROM a predefined list IN ORDER TO personalize the interview. | [x] | S2 |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
