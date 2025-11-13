@@ -23,11 +23,11 @@
 
 <Brief description of the runtime topology and environments.>
 
-- **Client**: <Androi - iOS / Browser over HTTP>
-- **API**: <Python 3.x>
-- **DB**: <SQLite3)
-- **Auth**: <JWT / OAuth2>
-- **Infra**: <AWS>
+- **Client**: Androi - iOS / Browser over HTTP
+- **API**: Python 3.x
+- **DB**: SQLite3
+- **Auth**: JWT / OAuth2
+- **Infra**: AWS
 
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
