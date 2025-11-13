@@ -6,8 +6,8 @@
 
 | ID | Requirement description | Developed | Sprint |
 |---:|-------------------------|:---------:|:-----:|
-| FR-01 | FR-02 THE SYSTEM SHALL BE ABLE TO INTEGRATE WITH the GPT OR GEMINI API TO GENERATE questions AND PROCESS answers IN real time SIMULATING an interview. | [x] | S1 |
-| FR-02 | <Recruiter can post a job> | [x] | S2 |
+| FR-02 | THE SYSTEM SHALL BE ABLE TO INTEGRATE WITH the GPT OR GEMINI API TO GENERATE questions AND PROCESS answers IN real time SIMULATING an interview. | [x] | S1 |
+| FR-03 | WHILE the user is in the conversation interface THE SYSTEM SHALL DISPLAY the AI responses in a coherent way. | [x] | S1 |
 | FR-03 | <Candidate can apply to a job> | [ ] | — |
 | FR-04 | <AI assistant suggests improvements to the resume> | [x] | S3 |
 | FR-05 | <…> | [ ] | — |
