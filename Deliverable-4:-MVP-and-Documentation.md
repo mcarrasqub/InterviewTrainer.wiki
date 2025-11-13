@@ -64,17 +64,10 @@
 
 ## 2.3 Data model
 
-_Brief rationale of the schema (normalization, claves foráneas, índices)._
-
-- **Entities**: `User`, `Recruiter`, `Job`, `Application`, `Message`, `Resume`
-- **Keys**: PK autoincrement, FKs con `ON DELETE RESTRICT` (o el que aplique)
-- **Indices**: `jobs(title)`, `applications(job_id, user_id)`
 
 **Diagram**  
 ![UML class - DiagramaER](https://github.com/user-attachments/assets/fdf374fe-72de-415a-a488-fb2bfd2fc072)
 
-
-> **Tip**: Si es relacional, muestra **cardinalidades** 1–N / N–M con tabla puente; si es NoSQL, explica colecciones y referencias.
 
 ---
 
