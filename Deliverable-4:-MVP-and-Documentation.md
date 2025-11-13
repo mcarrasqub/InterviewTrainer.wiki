@@ -10,8 +10,8 @@
 | FR-03 | WHILE the user is in the conversation interface THE SYSTEM SHALL DISPLAY the AI responses in a coherent way. | [x] | S1 |
 | FR-04 | DURING the whole interview session THE SYSTEM SHALL MAINTAIN the state/context of the conversation. | [x] | s1 |
 | FR-05 | THE SYSTEM SHALL VALIDATE AND NORMALIZE all the user inputs ENSURING they are not empty AND contain no unnecessary spaces. | [x] | S1 |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
+| FR-14 | HE SYSTEM SHALL IMPLEMENT a secure registration and login mechanism STORING credentials in an encrypted way. | [x] | s1 |
+| FR-16 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO LOG OUT at any time FINALIZING the active session correctly. | [x] | s1 |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
