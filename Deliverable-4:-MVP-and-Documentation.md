@@ -28,6 +28,7 @@
 - **DB**: <PostgreSQL / MySQL / MongoDB> (version)
 - **Auth**: <JWT / OAuth2>
 - **Infra**: <Docker / Kubernetes / Render / AWS / Vercel> (regions, versions if relevant)
+![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
 
 **Diagram**  
 _Add a PNG/SVG of your UML deployment diagram here:_
