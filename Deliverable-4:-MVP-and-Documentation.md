@@ -27,7 +27,7 @@
 - **API**: <Python 3.x>
 - **DB**: <SQLite3)
 - **Auth**: <JWT / OAuth2>
-- **Infra**: <AWS> (regions, versions if relevant)
+- **Infra**: <AWS>
 
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
