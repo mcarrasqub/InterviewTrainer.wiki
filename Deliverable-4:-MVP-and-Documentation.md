@@ -41,7 +41,7 @@
 - **Dependencies**: `auth` → `users`, `ai-assistant` → external LLM API, etc.
 
 **Diagram**  
-![Component diagram](./images/components.png)
+![Imagen de WhatsApp 2025-10-16 a las 18 51 14_3095a2d2](https://github.com/user-attachments/assets/c2dd1bdb-87f8-46c2-bb66-1f0dcba44bd4)
 
 > **Checklist UML**  
 > - [x] Interfaces y puertos  
