@@ -8,8 +8,23 @@
 |---:|-------------------------|:---------:|:-----:|
 | FR-02 | THE SYSTEM SHALL BE ABLE TO INTEGRATE WITH the GPT OR GEMINI API TO GENERATE questions AND PROCESS answers IN real time SIMULATING an interview. | [x] | S1 |
 | FR-03 | WHILE the user is in the conversation interface THE SYSTEM SHALL DISPLAY the AI responses in a coherent way. | [x] | S1 |
-| FR-03 | <Candidate can apply to a job> | [ ] | — |
-| FR-04 | <AI assistant suggests improvements to the resume> | [x] | S3 |
+| FR-04 | DURING the whole interview session THE SYSTEM SHALL MAINTAIN the state/context of the conversation. | [x] | s1 |
+| FR-05 | THE SYSTEM SHALL VALIDATE AND NORMALIZE all the user inputs ENSURING they are not empty AND contain no unnecessary spaces. | [x] | S1 |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
+| FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
 
 > **Format tip**: Write requirements as capabilities, en voz activa, medibles.  
