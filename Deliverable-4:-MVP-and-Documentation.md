@@ -62,11 +62,6 @@
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 51 14_3095a2d2](https://github.com/user-attachments/assets/c2dd1bdb-87f8-46c2-bb66-1f0dcba44bd4)
 
-> **Checklist UML**  
-> - [x] Interfaces y puertos  
-> - [x] Dependencias dirigidas  
-> - [x] Estereotipos (e.g., «service», «repository») cuando apliquen
-
 ## 2.3 Data model
 
 _Brief rationale of the schema (normalization, claves foráneas, índices)._
@@ -76,7 +71,8 @@ _Brief rationale of the schema (normalization, claves foráneas, índices)._
 - **Indices**: `jobs(title)`, `applications(job_id, user_id)`
 
 **Diagram**  
-![ER diagram](./images/data-model.png)
+![UML class - DiagramaER](https://github.com/user-attachments/assets/fdf374fe-72de-415a-a488-fb2bfd2fc072)
+
 
 > **Tip**: Si es relacional, muestra **cardinalidades** 1–N / N–M con tabla puente; si es NoSQL, explica colecciones y referencias.
 
