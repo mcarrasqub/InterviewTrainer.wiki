@@ -70,8 +70,6 @@
 | Timer pop-ups appeared unexpectedly for new users. | Add a short onboarding message explaining how timers work. | No |
 | Long question texts were hard to read on smaller screens. | Implement responsive design improvements for better readability on mobile. | No |
 | Motivational phrases were present but went unnoticed by most users. | Increase visual emphasis: larger text, distinct color, subtle animation. | Yes |
-| Lumo’s voice feature was appreciated, but the activation button was not obvious. | Relocate the voice activation button and add visual feedback when active. | Yes |
-
 
 
 ---
