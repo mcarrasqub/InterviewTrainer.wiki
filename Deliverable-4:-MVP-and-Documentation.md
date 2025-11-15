@@ -61,6 +61,18 @@
 **Diagram**  
 ![UML class - DiagramaER](https://github.com/user-attachments/assets/fdf374fe-72de-415a-a488-fb2bfd2fc072)
 
+## 3. Usability analysis
+
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+|-----------------------|-----------------------------|----------------------------------------|
+| Some users did not easily identify the “Start Interview” button. | Increase its size, add an icon, and improve contrast using the MAGNETO palette. | Yes |
+| The final feedback screen was clear, but users wanted a more visible breakdown per soft skill. | Reorganize the feedback section to highlight per-skill evaluation first. | No |
+| Timer pop-ups appeared unexpectedly for new users. | Add a short onboarding message explaining how timers work. | No |
+| Long question texts were hard to read on smaller screens. | Implement responsive design improvements for better readability on mobile. | No |
+| Motivational phrases were present but went unnoticed by most users. | Increase visual emphasis: larger text, distinct color, subtle animation. | Yes |
+| Lumo’s voice feature was appreciated, but the activation button was not obvious. | Relocate the voice activation button and add visual feedback when active. | Yes |
+
+
 
 ---
 
