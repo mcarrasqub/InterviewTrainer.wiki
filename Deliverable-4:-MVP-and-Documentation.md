@@ -86,8 +86,5 @@
 - Repo: <https://github.com/<org>/<repo>>
 - Project board: <https://github.com/<org>/<repo>/projects/1>
 
-<details>
-  <summary><strong>Commit message template</strong></summary>
-
 #4 Video 
 - Link: https://youtu.be/QLShgp1qFjs?si=mzUQTQSKbFruWOat
