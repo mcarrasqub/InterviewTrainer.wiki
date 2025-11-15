@@ -15,13 +15,13 @@
 | FR-17 | AFTER a successful login THE SYSTEM SHALL DISPLAY a welcome/dashboard screen WITH OPTIONS TO start an interview. | [x] | S1 |
 | FR-08 | THE SYSTEM SHALL COSTUMIZE the interview questions based on the user's role. | [x] | S2 |
 | FR-06 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO SELECT a job role FROM a predefined list IN ORDER TO personalize the interview. | [x] | S2 |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
+| FR-09 | THE SYSTEM SHALL ASK the AI to identify key soft skills demonstrated in the user’s responses (e.g., empathy, leadership, communication). | [x] | S2 |
+| FR-10 | THE SYSTEM SHALL BE ABLE TO REQUEST the AI TO ESTABLISH standardized metrics FOR EACH soft skill ACCORDING TO the predefined prompt provided by the developer. | [x] | S2 |
+| FR-11 | THE SYSTEM SHALL EVALUATE the responses based on the standarized metrics. | [x] | S2 |
+| FR-12 | AFTER the session, THE SYSTEM SHALL DISPLAY AI-generated feedback highlighting strengths and areas for improvement. | [x] | S2 |
+| FR-18 | The system shall store the score obtained by the user in each training session. | [x] | S2 |
+| FR-15 | The system shall store the score obtained by the user in each training session. | [x] | S2 |
+| FR-13 | AFTER each training session, THE SYSTEM SHALL DISPLAY the score obtained by the user. | [x] | S2 |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
 | FR-05 | <…> | [ ] | — |
