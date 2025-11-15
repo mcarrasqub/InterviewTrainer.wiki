@@ -22,13 +22,18 @@
 | FR-18 | The system shall store the score obtained by the user in each training session. | [x] | S2 |
 | FR-15 | The system shall store the score obtained by the user in each training session. | [x] | S2 |
 | FR-13 | AFTER each training session, THE SYSTEM SHALL DISPLAY the score obtained by the user. | [x] | S2 |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-| FR-05 | <…> | [ ] | — |
-
-> **Format tip**: Write requirements as capabilities, en voz activa, medibles.  
-> **Example**: “The system **sends** a confirmation email after successful registration.”
+| FR-19 | After the session, the system shall display a leaderboard showing the user’s accumulated score compared to other users in the same role, incorporating gamification elements | [x] | S3 |
+| FR-20 | THE SYSTEM SHALL DISPLAY basic performance analytics INCLUDING charts that illustrate improvement over time AND performance per interview per soft skill. | [x] | S3 |
+| FR-21 | THE SYSTEM SHALL DISPLAY the user's profile name AND information IN the profile tab. | [x] | S3 |
+| FR-21 | BEFORE interrupting an interview session THE SYSTEM SHOULD DISPLAY a confirmation prompt TO prevent accidental cancellation. | [x] | S3 |
+| FR-22 | THE SYSTEM SHALL PRESENT EXACTLY SEVEN QUESTIONS IN EACH INTERVIEW SESSION. | [x] | S3 |
+| FR-23 | THE SYSTEM SHALL APPLY A USER INTERFACE THEME CONSISTENT WITH THE MAGNETO COLOR PALETTE. | [x] | S4 |
+| FR-24 | THE SYSTEM SHALL PROVIDE AN INTUITIVE USER INTERFACE THAT ALLOWS USERS TO NAVIGATE, UNDERSTAND, AND INTERACT WITH ALL FEATURES | [x] | S4 |
+| FR-25 | THE SYSTEM SHALL DISPLAY MOTIVATIONAL PHRASES AT SPECIFIC MOMENTS DURING THE INTERVIEW SESSION | [x] | S4 |
+| FR-26 | THE SYSTEM SHALL INCORPORATE LUMO’S VOICE TO DELIVER AUDIO FEEDBACK AND READ QUESTIONS | [x] | S4 |
+| FR-27 | THE SYSTEM SHALL RECORD AND DISPLAY ACCUMULATED TIME STATISTICS FOR EACH INTERVIEW SESSION | [x] | S4 |
+| FR-28 | THE SYSTEM SHALL DISPLAY TIMER POP-UPS DURING THE INTERVIEW SESSION TO NOTIFY THE USER ABOUT REMAINING TIME | [x] | S4 |
+| FR-29 |  THE SYSTEM SHALL CALCULATE A TIME MANAGEMENT SCORE FOR EACH INTERVIEW SESSION BASED ON THE USER’S RESPONSE TIME FOR EVERY QUESTION COMPARED TO THE EXPECTED TIME RANGE. | [x] | S4 |
 
 ---
 
@@ -38,11 +43,6 @@
 
 <Brief description of the runtime topology and environments.>
 
-- **Client**: Androi - iOS / Browser over HTTP
-- **API**: Python 3.x
-- **DB**: SQLite3
-- **Auth**: JWT / OAuth2
-- **Infra**: AWS
 
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 32 22_65dd0d6f](https://github.com/user-attachments/assets/b399d3a1-651c-4be2-b8e4-f740247a2802)
