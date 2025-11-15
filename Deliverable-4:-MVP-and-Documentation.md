@@ -1,6 +1,5 @@
 # 1. Project requirements
 
-> **Scope**: List the functional requirements from Deliverable 1, mark which ones were developed, and indicate the sprint. Add any new requirements defined during development.
 
 ### 1.1 Functional requirements
 
