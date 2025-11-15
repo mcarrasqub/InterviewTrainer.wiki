@@ -50,29 +50,7 @@
 
 ## 2.2 Implementation view (Component diagram)
 
-<modules and main dependencies.>
 
-- **auth**: JWT authentication, login, session validation  
-- **users**: user profiles, analytics storage  
-- **interview-trainer**: interview sessions, chat flow, message handling  
-- **evaluation**: scoring, competency analysis, feedback report generation  
-- **ai-assistant**: integration with external LLM (Gemini API)  
-- **config**: environment configuration (.env)  
-- **database-access**: ORM operations (SQLite/PostgreSQL)
-
-**Dependencies**
-- auth → users  
-- auth → database  
-- interview-trainer → auth  
-- interview-trainer → ai-assistant  
-- interview-trainer → database  
-- evaluation → interview-trainer  
-- evaluation → ai-assistant  
-- evaluation → database  
-- ai-assistant → external LLM API  
-- ai-assistant → config  
-- config → all modules  
-- database → all modules using ORM  
 
 **Diagram**  
 ![Imagen de WhatsApp 2025-10-16 a las 18 51 14_3095a2d2](https://github.com/user-attachments/assets/c2dd1bdb-87f8-46c2-bb66-1f0dcba44bd4)
