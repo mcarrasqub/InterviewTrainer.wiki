@@ -90,4 +90,4 @@
   <summary><strong>Commit message template</strong></summary>
 
 #4 Video 
-- Link: 
+- Link: https://youtu.be/QLShgp1qFjs?si=mzUQTQSKbFruWOat
