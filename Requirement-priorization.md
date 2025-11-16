@@ -26,15 +26,15 @@
 | 23  | S✅              | Interrupt interview      | THE SYSTEM SHOULD PROVIDE the user WITH THE ABILITY TO end the interview session at any moment. |
 | 24  | S✅              | Interruption conditions      | IF THE USER INTERRUPTS the session THEN THE SYSTEM SHOULD DISPLAY a message saying that the system is unable to asses a score or feedback |
 | 25  | S✅              | Interruption confirmation      | BEFORE interrupting an interview session, THE SYSTEM SHOULD DISPLAY a confirmation prompt to prevent accidental cancellation. |
-| 26  | S👌              | Interview tips or quotes                                      | THE SYSTEM SHOULD DISPLAY short interview tips or motivational quotes after the completion of interview simulation. |
+| 26  | S✅              | Interview tips or quotes                                      | THE SYSTEM SHOULD DISPLAY short interview tips or motivational quotes during the interview. |
 | 27  | S✅              | Gamification elements                                         | THE SYSTEM SHOULD DISPLAY gamified elements such as streaks or badges to encourage continued engagement and motivation. |
 | 28  | S              | Submission confirmation                                 | THE SYSTEM SHOULD DISPLAY a confirmation button for user before ending an interview session to prevent accidental submission. |
 | 29   | S✅              | Stablishing scoring benchmarks  | THE SYSTEM SHOULD STABLISH standarized scoring benchmarks for each level( "Beginner", "Ready", or "Expert") |
 | 30  | S✅              | Scoring benchmarks                                            | AFTER an  interview session, THE SYSTEM SHOULD DISPLAY scoring benchmarks such as "Beginner", "Ready", or "Expert". | 
-| 31  | C              | Voice input using speech-to-text    | THE SYSTEM COULD ALLOW voice input using speech-to-text to simulate verbal responses. |
-| 32  | C              | Emotion or tone detection (text-based) | THE SYSTEM COULD ANALYZE user responses to detect emotional tone (e.g., confidence, empathy, nervousness) using text-based emotion classification models. |
+| 31  | C✅              | Lumo Voice    | THE SYSTEM COULD GENERATE a voice message FOR the user AFTER sending an AI-generated textual response. |
+| 32  | C✖️              | Emotion or tone detection (text-based) | THE SYSTEM COULD ANALYZE user responses to detect emotional tone (e.g., confidence, empathy, nervousness) using text-based emotion classification models. |
 | 33  | C✅              | Leaderboard                                                   | THE SYSTEM COULD DISPLAY a leaderboard that compares user performance anonymously to encourage optional competitive motivation. |
-| 34   | C              | AI tone adjustment                  | THE SYSTEM SHOULD ALLOW configuration of the AI’s tone or style (e.g., formal HR, casual recruiter) to simulate different interview environments. |
+| 34   | C✖️              | AI tone adjustment                  | THE SYSTEM SHOULD ALLOW configuration of the AI’s tone or style (e.g., formal HR, casual recruiter) to simulate different interview environments. |
 | 35   | W              | Conversation logging                | THE SYSTEM SHALL STORE the full transcript of each interview session for future review and feedback analysis. |
 | 36  | W              | Loading indicator                                             | THE SYSTEM SHALL DISPLAY a loading indicator while the AI interview simulation is initializing to inform the user of the process status. |
 | 30  | W              | Multilingual support      | THE SYSTEM COULD PROVIDE multilingual support to allow users to interact with the interface and complete interviews in different languages. |
