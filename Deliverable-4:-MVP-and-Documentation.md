@@ -78,7 +78,7 @@
 
 
 **Links**
-- Repo: <https://github.com/<org>/<repo>>
+- Repo: <https://github.com/mcarrasqub/InterviewTrainer>
 - Project board: <https://github.com/<org>/<repo>/projects/1>
 
 #4 Video 
