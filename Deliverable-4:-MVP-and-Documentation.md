@@ -76,11 +76,6 @@
 
 # 3. Repository
 
-> The repository includes commits from every team member. Each commit message references the requirement ID (e.g., `feat(auth): FR-01 user signup with email/password`).
-
-- **Main branches**: `main`, `develop`  
-- **Feature branches**: `feature/ai-assistant`, `feature/jobs-crud`, …
-- **Conventional commits** (recomendado): `feat`, `fix`, `docs`, `refactor`, `test`, `chore`
 
 **Links**
 - Repo: <https://github.com/<org>/<repo>>
